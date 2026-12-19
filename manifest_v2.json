@@ -1,0 +1,32 @@
+{
+  "item": {
+    "id": "979884895031",
+    "restype": "watchface",
+    "name": "微表格",
+    "description": "一款可以在手环上办公做表格的原生应用，office365格式原版兼容，支持原版office365的大部分功能。",
+    "preview": [
+      "media/ChatGPT 图像 2026年12月19日 20_01_16.png",
+      "media/ChatGPT 图像 2026年12月19日 20_01_19.png",
+      "media/ChatGPT 图像 2026年12月19日 20_01_29.png"
+    ],
+    "icon": "media/27176fa07cbb4d36947f83b6c17b46b4.png",
+    "cover": "media/无标题.webp",
+    "author": [
+      {
+        "name": "lhy",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [],
+  "downloads": {
+    "xmb10p": {
+      "version": "0.8.1",
+      "file_name": "downloads/微表格-v0.8.1-10pro-3.101.043.bin",
+      "versionCode": 2049
+    }
+  },
+  "ext": {
+    "enableAstroBoxCreatorFeatures": true
+  }
+}
